@@ -1,0 +1,8 @@
+{
+  "name": "ICTF — ICT Online School",
+  "description": "Islandwide online ICT classes for Grade 6 to G.C.E. A/L students in Sri Lanka via Zoom, taught by educator S.N. Vithoo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
